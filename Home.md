@@ -6,5 +6,7 @@ Podstawowe funkcje zawarte w aplikacji:
 * tworzenie własnych rutyn przez użytkownika
 * zapis przebiegu rutyny oraz opis efektów
 * ocena / opis efektów poszczególnych produktów zawartych w bazie / dodanych przez użytkownika
+* dodawanie produktów przez użytkownika
 * rekomendacje produktów na podstawie wypełnionej ankiety
+
 Baza produktów - PostgreSQL
